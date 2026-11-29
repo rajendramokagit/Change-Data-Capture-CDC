@@ -32,3 +32,7 @@ CDC data flow
 7. Power BI
    
    Business users consume the latest employee information through dashboards and reports.
+
+
+
+
